@@ -57,6 +57,10 @@ ___
 | 16 | Configuring Spanning Tree | Beginner | [Lab16-STP-Configuration.md](Lab16-STP-Configuration.md) |
 | 17 | RSTP: Root Bridge Behavior and Link Types | Beginner | [Lab17-RSTP.md](Lab17-RSTP.md) |
 | 18 | EtherChannel: LACP, PAgP, Static, and Load Balancing | Beginner | [Lab18-EtherChannel.md](Lab18-EtherChannel.md) |
+| 19 | Floating Static Routes and Failover Testing | Beginner | [Lab19-Floating-Static-Routes.md](Lab19-Floating-Static-Routes.md) |
+| 20 | EIGRP: Multiple AS, Auto-Summary, and Unequal-Cost Load Balancing | Beginner | [Lab20-EIGRP.md](Lab20-EIGRP.md) |
+| 21 | OSPF: ASBR Default Route Injection and Passive Interfaces | Beginner | [Lab21-OSPF-ASBR-Default-Route.md](Lab21-OSPF-ASBR-Default-Route.md) |
+| 22 | OSPF: Reference Bandwidth, Hello Timers, and Default Route Injection | Beginner | [Lab22-OSPF-Reference-Bandwidth.md](Lab22-OSPF-Reference-Bandwidth.md) |
 
 <div dir="rtl">
 

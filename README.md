@@ -9,4 +9,4 @@ Hands-on CCNA labs in the same style as the lessons: English/Arabic headings, AS
 
 اللابات العملية بنفس أسلوب الدروس، وفي آخر كل لاب شرح مبسط بالعامية.
 
-➡️ **[Labs index](Labs/README.md)** — 18 labs, from network devices and cabling up to EtherChannel: LACP, PAgP, Static, and Load Balancing.
+➡️ **[Labs index](Labs/README.md)** — 22 labs, from network devices and cabling up to OSPF: Reference Bandwidth, Hello Timers, and Default Route Injection.
