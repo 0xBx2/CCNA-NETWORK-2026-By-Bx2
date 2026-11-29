@@ -69,6 +69,10 @@ ___
 | 28 | OSPF Routing with Standard ACLs: Policy Enforcement | Beginner | [Lab28-Standard-ACLs.md](Lab28-Standard-ACLs.md) |
 | 29 | Extended ACLs: Destination and Port-Based Filtering | Beginner | [Lab29-Extended-ACLs.md](Lab29-Extended-ACLs.md) |
 | 30 | Network Discovery: CDP and LLDP | Beginner | [Lab30-CDP-LLDP.md](Lab30-CDP-LLDP.md) |
+| 31 | NTP: Network Time Synchronization | Beginner | [Lab31-NTP.md](Lab31-NTP.md) |
+| 32 | DNS Configuration and Name Resolution | Beginner | [Lab32-DNS.md](Lab32-DNS.md) |
+| 33 | DHCP Server, DHCP Client, and DHCP Relay | Beginner | [Lab33-DHCP.md](Lab33-DHCP.md) |
+| 34 | SNMP Fundamentals, MIB Queries, and Remote Device Management | Beginner | [Lab34-SNMP.md](Lab34-SNMP.md) |
 
 <div dir="rtl">
 
