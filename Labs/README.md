@@ -84,7 +84,5 @@ ___
 ___
 <br>
 
-# Credits
-
 <br><br>
 <h1 align="center">BY Bx2 ❤️.</h1>
