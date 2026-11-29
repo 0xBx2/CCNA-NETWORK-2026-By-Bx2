@@ -49,6 +49,10 @@ ___
 | 08 | Configuring Static Routes | Beginner | [Lab08-Static-Routes.md](Lab08-Static-Routes.md) |
 | 09 | Troubleshooting Static Routes | Beginner | [Lab09-Static-Routes-Troubleshooting.md](Lab09-Static-Routes-Troubleshooting.md) |
 | 10 | VLSM & Static Routing | Beginner | [Lab10-VLSM.md](Lab10-VLSM.md) |
+| 11 | VLANs Part 1: Configuration and Inter-VLAN Routing | Beginner | [Lab11-VLANs-Part-1.md](Lab11-VLANs-Part-1.md) |
+| 12 | VLANs Part 2: Trunks, Allowed Lists, and Router-on-a-Stick | Beginner | [Lab12-VLANs-Part-2.md](Lab12-VLANs-Part-2.md) |
+| 13 | Multilayer Switching: SVIs and Inter-VLAN Routing | Beginner | [Lab13-Multilayer-Switching.md](Lab13-Multilayer-Switching.md) |
+| 14 | VTP, Trunking, and VLAN Management | Beginner | [Lab14-VTP-Trunking.md](Lab14-VTP-Trunking.md) |
 
 <div dir="rtl">
 

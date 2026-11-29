@@ -9,4 +9,4 @@ Hands-on CCNA labs in the same style as the lessons: English/Arabic headings, AS
 
 اللابات العملية بنفس أسلوب الدروس، وفي آخر كل لاب شرح مبسط بالعامية.
 
-➡️ **[Labs index](Labs/README.md)** — 10 labs, from network devices and cabling up to VLSM & Static Routing.
+➡️ **[Labs index](Labs/README.md)** — 14 labs, from network devices and cabling up to VTP, Trunking, and VLAN Management.
