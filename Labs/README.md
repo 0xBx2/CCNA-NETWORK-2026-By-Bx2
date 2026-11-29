@@ -81,6 +81,11 @@ ___
 | 40 | Voice VLANs and Router-on-a-Stick | Beginner | [Lab40-Voice-VLANs.md](Lab40-Voice-VLANs.md) |
 | 41 | Quality of Service: DSCP Marking and Traffic Classification | Beginner | [Lab41-QoS.md](Lab41-QoS.md) |
 | 42 | Port Security | Beginner | [Lab42-Port-Security.md](Lab42-Port-Security.md) |
+| 43 | DHCP Snooping | Beginner | [Lab43-DHCP-Snooping.md](Lab43-DHCP-Snooping.md) |
+| 44 | Dynamic ARP Inspection | Beginner | [Lab44-DAI.md](Lab44-DAI.md) |
+| 45 | STP and HSRP Synchronization | Beginner | [Lab45-STP-HSRP-Sync.md](Lab45-STP-HSRP-Sync.md) |
+| 46 | GRE Tunnels | Beginner | [Lab46-GRE-Tunnels.md](Lab46-GRE-Tunnels.md) |
+| 47 | Wireless LANs and WLC Configuration | Beginner | [Lab47-Wireless-LANs.md](Lab47-Wireless-LANs.md) |
 
 <div dir="rtl">
 

@@ -9,4 +9,4 @@ Hands-on CCNA labs in the same style as the lessons: English/Arabic headings, AS
 
 اللابات العملية بنفس أسلوب الدروس، وفي آخر كل لاب شرح مبسط بالعامية.
 
-➡️ **[Labs index](Labs/README.md)** — 42 labs, from network devices and cabling up to Port Security.
+➡️ **[Labs index](Labs/README.md)** — 47 labs, from network devices and cabling up to Wireless LANs and WLC Configuration.
