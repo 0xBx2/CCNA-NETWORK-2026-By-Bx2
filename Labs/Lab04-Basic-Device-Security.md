@@ -245,14 +245,5 @@ ___
 
 </div>
 
-___
-<br>
-
-<div dir="rtl">
-
-**المصدر:** اللاب ده متبني على Day 04 من ريبو https://github.com/TushanDorsey/Network-Engineering-Labs-CCNA-2026 ، واتعادت صياغته وشرحه بالعربي.
-
-</div>
-
 <br><br>
 <h1 align="center">BY Bx2 ❤️.</h1>
