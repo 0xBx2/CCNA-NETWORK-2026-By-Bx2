@@ -61,6 +61,10 @@ ___
 | 20 | EIGRP: Multiple AS, Auto-Summary, and Unequal-Cost Load Balancing | Beginner | [Lab20-EIGRP.md](Lab20-EIGRP.md) |
 | 21 | OSPF: ASBR Default Route Injection and Passive Interfaces | Beginner | [Lab21-OSPF-ASBR-Default-Route.md](Lab21-OSPF-ASBR-Default-Route.md) |
 | 22 | OSPF: Reference Bandwidth, Hello Timers, and Default Route Injection | Beginner | [Lab22-OSPF-Reference-Bandwidth.md](Lab22-OSPF-Reference-Bandwidth.md) |
+| 23 | OSPF Troubleshooting: Serial Links, Neighbor Failures, and Missing Routes | Beginner | [Lab23-OSPF-Troubleshooting.md](Lab23-OSPF-Troubleshooting.md) |
+| 24 | HSRP Gateway Redundancy: Failover, Preemption, and Virtual IPs | Beginner | [Lab24-HSRP.md](Lab24-HSRP.md) |
+| 25 | IPv6 Dual-Stack Configuration on a Multi-LAN Router | Beginner | [Lab25-IPv6-Dual-Stack.md](Lab25-IPv6-Dual-Stack.md) |
+| 26 | IPv6 Addressing: EUI-64, Link-Local, and Static Routes | Beginner | [Lab26-IPv6-Addressing.md](Lab26-IPv6-Addressing.md) |
 
 <div dir="rtl">
 
