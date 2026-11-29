@@ -77,6 +77,10 @@ ___
 | 36 | SSH: Secure Remote Access and Management | Beginner | [Lab36-SSH.md](Lab36-SSH.md) |
 | 37 | FTP and TFTP: Cisco IOS File Transfer and Upgrade | Beginner | [Lab37-FTP-TFTP.md](Lab37-FTP-TFTP.md) |
 | 38 | Static NAT | Beginner | [Lab38-Static-NAT.md](Lab38-Static-NAT.md) |
+| 39 | Dynamic NAT and PAT | Beginner | [Lab39-Dynamic-NAT.md](Lab39-Dynamic-NAT.md) |
+| 40 | Voice VLANs and Router-on-a-Stick | Beginner | [Lab40-Voice-VLANs.md](Lab40-Voice-VLANs.md) |
+| 41 | Quality of Service: DSCP Marking and Traffic Classification | Beginner | [Lab41-QoS.md](Lab41-QoS.md) |
+| 42 | Port Security | Beginner | [Lab42-Port-Security.md](Lab42-Port-Security.md) |
 
 <div dir="rtl">
 
