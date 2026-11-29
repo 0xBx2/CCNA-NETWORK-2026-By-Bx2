@@ -9,4 +9,4 @@ Hands-on CCNA labs in the same style as the lessons: English/Arabic headings, AS
 
 اللابات العملية بنفس أسلوب الدروس، وفي آخر كل لاب شرح مبسط بالعامية.
 
-➡️ **[Labs index](Labs/README.md)** · [Lab 1 — Network Devices](Labs/Lab1-Network-Devices-2026.md) · [Lab 2 — Connecting Devices](Labs/Lab2-Connecting-Devices-2026.md) · [Lab 3 — OSI & DHCP](Labs/Lab3-OSI-DHCP-Packet-Analysis-2026.md)
+➡️ **[Labs index](Labs/README.md)** · [Lab 1 — Network Devices](Labs/Lab01-Network-Devices.md) · [Lab 2 — Connecting Devices](Labs/Lab02-Connecting-Devices.md) · [Lab 3 — OSI & DHCP](Labs/Lab03-OSI-DHCP-Packet-Analysis.md)

@@ -39,9 +39,9 @@ ___
 
 | Lab | Topic | Level | File |
 |---|---|---|---|
-| 1 | Network Devices & Enterprise Topology | Beginner | [Lab1-Network-Devices-2026.md](Lab1-Network-Devices-2026.md) |
-| 2 | Connecting Devices & Cable Types | Beginner | [Lab2-Connecting-Devices-2026.md](Lab2-Connecting-Devices-2026.md) |
-| 3 | OSI Model & DHCP Packet Analysis | Beginner | [Lab3-OSI-DHCP-Packet-Analysis-2026.md](Lab3-OSI-DHCP-Packet-Analysis-2026.md) |
+| 1 | Network Devices & Enterprise Topology | Beginner | [Lab01-Network-Devices.md](Lab01-Network-Devices.md) |
+| 2 | Connecting Devices & Cable Types | Beginner | [Lab02-Connecting-Devices.md](Lab02-Connecting-Devices.md) |
+| 3 | OSI Model & DHCP Packet Analysis | Beginner | [Lab03-OSI-DHCP-Packet-Analysis.md](Lab03-OSI-DHCP-Packet-Analysis.md) |
 
 <div dir="rtl">
 
