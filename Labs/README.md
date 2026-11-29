@@ -53,6 +53,10 @@ ___
 | 12 | VLANs Part 2: Trunks, Allowed Lists, and Router-on-a-Stick | Beginner | [Lab12-VLANs-Part-2.md](Lab12-VLANs-Part-2.md) |
 | 13 | Multilayer Switching: SVIs and Inter-VLAN Routing | Beginner | [Lab13-Multilayer-Switching.md](Lab13-Multilayer-Switching.md) |
 | 14 | VTP, Trunking, and VLAN Management | Beginner | [Lab14-VTP-Trunking.md](Lab14-VTP-Trunking.md) |
+| 15 | Analyzing STP: Port Roles Across Four Switches | Beginner | [Lab15-STP-Port-Roles.md](Lab15-STP-Port-Roles.md) |
+| 16 | Configuring Spanning Tree | Beginner | [Lab16-STP-Configuration.md](Lab16-STP-Configuration.md) |
+| 17 | RSTP: Root Bridge Behavior and Link Types | Beginner | [Lab17-RSTP.md](Lab17-RSTP.md) |
+| 18 | EtherChannel: LACP, PAgP, Static, and Load Balancing | Beginner | [Lab18-EtherChannel.md](Lab18-EtherChannel.md) |
 
 <div dir="rtl">
 
