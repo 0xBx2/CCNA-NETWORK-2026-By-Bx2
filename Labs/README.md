@@ -65,6 +65,10 @@ ___
 | 24 | HSRP Gateway Redundancy: Failover, Preemption, and Virtual IPs | Beginner | [Lab24-HSRP.md](Lab24-HSRP.md) |
 | 25 | IPv6 Dual-Stack Configuration on a Multi-LAN Router | Beginner | [Lab25-IPv6-Dual-Stack.md](Lab25-IPv6-Dual-Stack.md) |
 | 26 | IPv6 Addressing: EUI-64, Link-Local, and Static Routes | Beginner | [Lab26-IPv6-Addressing.md](Lab26-IPv6-Addressing.md) |
+| 27 | IPv6 Static Routes, SLAAC, and Backup Paths | Beginner | [Lab27-IPv6-Static-Routes.md](Lab27-IPv6-Static-Routes.md) |
+| 28 | OSPF Routing with Standard ACLs: Policy Enforcement | Beginner | [Lab28-Standard-ACLs.md](Lab28-Standard-ACLs.md) |
+| 29 | Extended ACLs: Destination and Port-Based Filtering | Beginner | [Lab29-Extended-ACLs.md](Lab29-Extended-ACLs.md) |
+| 30 | Network Discovery: CDP and LLDP | Beginner | [Lab30-CDP-LLDP.md](Lab30-CDP-LLDP.md) |
 
 <div dir="rtl">
 

@@ -9,4 +9,4 @@ Hands-on CCNA labs in the same style as the lessons: English/Arabic headings, AS
 
 اللابات العملية بنفس أسلوب الدروس، وفي آخر كل لاب شرح مبسط بالعامية.
 
-➡️ **[Labs index](Labs/README.md)** — 26 labs, from network devices and cabling up to IPv6 Addressing: EUI-64, Link-Local, and Static Routes.
+➡️ **[Labs index](Labs/README.md)** — 30 labs, from network devices and cabling up to Network Discovery: CDP and LLDP.
