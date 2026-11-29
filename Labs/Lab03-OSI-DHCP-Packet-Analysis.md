@@ -1,3 +1,5 @@
+<img src="../Assets/Lab03-OSI-Model-By-Bx2.png">
+
 # Lab 3 — OSI Model & DHCP Packet Analysis
 
 ## لاب 3 — الـ OSI Model وتحليل باكيت DHCP

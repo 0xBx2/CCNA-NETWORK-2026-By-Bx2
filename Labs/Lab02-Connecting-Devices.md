@@ -1,3 +1,5 @@
+<img src="../Assets/Lab02-Cable-Types-By-Bx2.png">
+
 # Lab 2 — Connecting Devices & Cable Types
 
 ## لاب 2 — توصيل الأجهزة وأنواع الكابلات

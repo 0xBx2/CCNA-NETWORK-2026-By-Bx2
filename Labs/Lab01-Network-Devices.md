@@ -1,3 +1,5 @@
+<img src="../Assets/Lab01-Network-Devices-By-Bx2.png">
+
 # Lab 1 — Network Devices & Enterprise Topology
 
 ## لاب 1 — أجهزة الشبكة وشكل شبكة الشركة

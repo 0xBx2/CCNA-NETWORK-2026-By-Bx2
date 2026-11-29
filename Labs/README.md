@@ -42,6 +42,9 @@ ___
 | 1 | Network Devices & Enterprise Topology | Beginner | [Lab01-Network-Devices.md](Lab01-Network-Devices.md) |
 | 2 | Connecting Devices & Cable Types | Beginner | [Lab02-Connecting-Devices.md](Lab02-Connecting-Devices.md) |
 | 3 | OSI Model & DHCP Packet Analysis | Beginner | [Lab03-OSI-DHCP-Packet-Analysis.md](Lab03-OSI-DHCP-Packet-Analysis.md) |
+| 4 | Basic Device Security & IOS Administration | Beginner | [Lab04-Basic-Device-Security.md](Lab04-Basic-Device-Security.md) |
+| 5 | Ethernet LAN Switching & MAC Address Table | Beginner | [Lab05-Ethernet-LAN-Switching.md](Lab05-Ethernet-LAN-Switching.md) |
+| 6 | IPv4 Addressing & Router Interfaces | Beginner | [Lab06-IPv4-Addressing.md](Lab06-IPv4-Addressing.md) |
 
 <div dir="rtl">
 
