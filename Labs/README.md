@@ -73,6 +73,10 @@ ___
 | 32 | DNS Configuration and Name Resolution | Beginner | [Lab32-DNS.md](Lab32-DNS.md) |
 | 33 | DHCP Server, DHCP Client, and DHCP Relay | Beginner | [Lab33-DHCP.md](Lab33-DHCP.md) |
 | 34 | SNMP Fundamentals, MIB Queries, and Remote Device Management | Beginner | [Lab34-SNMP.md](Lab34-SNMP.md) |
+| 35 | Syslog Configuration and Centralized Network Logging | Beginner | [Lab35-Syslog.md](Lab35-Syslog.md) |
+| 36 | SSH: Secure Remote Access and Management | Beginner | [Lab36-SSH.md](Lab36-SSH.md) |
+| 37 | FTP and TFTP: Cisco IOS File Transfer and Upgrade | Beginner | [Lab37-FTP-TFTP.md](Lab37-FTP-TFTP.md) |
+| 38 | Static NAT | Beginner | [Lab38-Static-NAT.md](Lab38-Static-NAT.md) |
 
 <div dir="rtl">
 
