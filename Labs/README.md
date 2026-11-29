@@ -39,12 +39,16 @@ ___
 
 | Lab | Topic | Level | File |
 |---|---|---|---|
-| 1 | Network Devices & Enterprise Topology | Beginner | [Lab01-Network-Devices.md](Lab01-Network-Devices.md) |
-| 2 | Connecting Devices & Cable Types | Beginner | [Lab02-Connecting-Devices.md](Lab02-Connecting-Devices.md) |
-| 3 | OSI Model & DHCP Packet Analysis | Beginner | [Lab03-OSI-DHCP-Packet-Analysis.md](Lab03-OSI-DHCP-Packet-Analysis.md) |
-| 4 | Basic Device Security & IOS Administration | Beginner | [Lab04-Basic-Device-Security.md](Lab04-Basic-Device-Security.md) |
-| 5 | Ethernet LAN Switching & MAC Address Table | Beginner | [Lab05-Ethernet-LAN-Switching.md](Lab05-Ethernet-LAN-Switching.md) |
-| 6 | IPv4 Addressing & Router Interfaces | Beginner | [Lab06-IPv4-Addressing.md](Lab06-IPv4-Addressing.md) |
+| 01 | Network Devices & Enterprise Topology | Beginner | [Lab01-Network-Devices.md](Lab01-Network-Devices.md) |
+| 02 | Connecting Devices & Cable Types | Beginner | [Lab02-Connecting-Devices.md](Lab02-Connecting-Devices.md) |
+| 03 | OSI Model & DHCP Packet Analysis | Beginner | [Lab03-OSI-DHCP-Packet-Analysis.md](Lab03-OSI-DHCP-Packet-Analysis.md) |
+| 04 | Basic Device Security & Cisco IOS Administration | Beginner | [Lab04-Basic-Device-Security.md](Lab04-Basic-Device-Security.md) |
+| 05 | Ethernet LAN Switching & MAC Address Tables | Beginner | [Lab05-Ethernet-LAN-Switching.md](Lab05-Ethernet-LAN-Switching.md) |
+| 06 | IPv4 Addressing & Router Interface Setup | Beginner | [Lab06-IPv4-Addressing.md](Lab06-IPv4-Addressing.md) |
+| 07 | Interface Configuration & Device Management | Beginner | [Lab07-Interface-Configuration.md](Lab07-Interface-Configuration.md) |
+| 08 | Configuring Static Routes | Beginner | [Lab08-Static-Routes.md](Lab08-Static-Routes.md) |
+| 09 | Troubleshooting Static Routes | Beginner | [Lab09-Static-Routes-Troubleshooting.md](Lab09-Static-Routes-Troubleshooting.md) |
+| 10 | VLSM & Static Routing | Beginner | [Lab10-VLSM.md](Lab10-VLSM.md) |
 
 <div dir="rtl">
 

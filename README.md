@@ -9,4 +9,4 @@ Hands-on CCNA labs in the same style as the lessons: English/Arabic headings, AS
 
 اللابات العملية بنفس أسلوب الدروس، وفي آخر كل لاب شرح مبسط بالعامية.
 
-➡️ **[Labs index](Labs/README.md)** — 6 labs so far: network devices, cabling, OSI and DHCP, device security, Ethernet switching, IPv4 addressing.
+➡️ **[Labs index](Labs/README.md)** — 10 labs, from network devices and cabling up to VLSM & Static Routing.
